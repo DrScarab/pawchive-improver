@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         Pawchive Reader
 // @namespace    https://github.com/DrScarab/pawchive-improver
-// @version      1.2.1
-// @description  Text size, line height, typeface and width controls, word count, reading progress, and duplicate prev/next navigation for Pawchive posts.
+// @version      1.2.2
+// @description  Reading controls for Pawchive posts: text size, width, typeface, word count, reading progress and bottom prev/next navigation.
 // @author       DrScarab
 // @license      MIT
 // @homepageURL  https://github.com/DrScarab/pawchive-improver
