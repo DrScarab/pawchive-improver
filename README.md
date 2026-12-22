@@ -63,4 +63,4 @@ node --check pawchive-reader.user.js
 
 ## License
 
-MIT © 2026 DrScarab
+MITNC-1.0 © 2026 DrScarab — see [LICENSE](LICENSE).

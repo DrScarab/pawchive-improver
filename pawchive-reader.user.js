@@ -4,7 +4,7 @@
 // @version      1.2.2
 // @description  Reading controls for Pawchive posts: text size, width, typeface, word count, reading progress and bottom prev/next navigation.
 // @author       DrScarab
-// @license      MIT
+// @license      LicenseRef-MITNC-1.0
 // @homepageURL  https://github.com/DrScarab/pawchive-improver
 // @supportURL   https://github.com/DrScarab/pawchive-improver/issues
 // @updateURL    https://raw.githubusercontent.com/DrScarab/pawchive-improver/main/pawchive-reader.user.js
